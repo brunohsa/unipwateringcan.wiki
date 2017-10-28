@@ -1,10 +1,10 @@
 Procurar no projeto um arquivo chamado _**application.properties**_, dentro desse arquivo possui as seguintes configurações :
 
-#Servidor Web
+## Servidor
 
-server.port=8080 -> Porta que o servidor será publicado.
+**server.port=8080 ->** Porta que o servidor será publicado.
 
-#Banco de dados
+## Banco de dados
 
 **spring.datasource.driver-class-name=com.mysql.jdbc.Driver ->** Driver de conexão do bando de dados(nesse caso mysql).
 
