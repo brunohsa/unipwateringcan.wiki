@@ -2,7 +2,7 @@
 
 2. Após a instalação, abrir o mysql e fazer a criação do banco de dados: 
    
-   **CREATE DATABASE waterincan_**.
+   _**CREATE DATABASE waterincan**._
 
 3. Fazer as [CONFIGURAÇÕES DO SERVIDOR](https://github.com/brunohsa/unipwateringcan/wiki/Configura%C3%A7%C3%A3o-Servidor)
 
