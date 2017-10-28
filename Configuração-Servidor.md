@@ -1,12 +1,19 @@
 Procurar no projeto um arquivo chamado _**application.properties**_, dentro desse arquivo possui as seguintes configurações :
 
 #Servidor Web
+
 server.port=8080 -> Porta que o servidor será publicado.
 
 #Banco de dados
-spring.datasource.driver-class-name=com.mysql.jdbc.Driver -> Driver de conexão do bando de dados(nesse caso mysql).
-spring.datasource.username=root -> Nome do usuário no bando de dados.
-spring.datasource.password=123456 -> Senha para conectar no banco de dados.
-spring.datasource.url=jdbc:mysql://localhost:3306/{nome_bd} -> URL de conexão com o banco de dados
-spring.jpa.hibernate.ddl-auto=update -> Configuração que diz para o hibernate se ele irá fazer a atualização e criação de tabelas automaticamente.
-spring.jpa.show-sql=true -> Configuração para printar as queries que o hibernate irá fazer.
+
+**spring.datasource.driver-class-name=com.mysql.jdbc.Driver ->** Driver de conexão do bando de dados(nesse caso mysql).
+
+**spring.datasource.username=root ->** Nome do usuário no bando de dados.
+
+**spring.datasource.password=123456 ->** Senha para conectar no banco de dados.
+
+**spring.datasource.url=jdbc:mysql://localhost:3306/{nome_bd} ->** URL de conexão com o banco de dados
+
+**spring.jpa.hibernate.ddl-auto=update ->** Configuração que diz para o hibernate se ele irá fazer a atualização e criação de tabelas automaticamente.
+
+**spring.jpa.show-sql=true ->** Configuração para printar as queries que o hibernate irá fazer.
